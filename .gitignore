@@ -1,0 +1,27 @@
+# 1. 数据集
+data/
+*.zip
+*.tar.gz
+
+# 2. 模型权重文件
+models/
+*.pth
+*.pt
+*.ckpt
+
+# 3. Python 运行时产生的垃圾缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 4. 虚拟环境目录
+venv/
+env/
+.conda/
+
+# 5. IDE 的配置文件
+.vscode/
+.idea/
+
+# 6. 系统自动生成的隐藏垃圾文件
+.DS_Store
